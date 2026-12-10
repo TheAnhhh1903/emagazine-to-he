@@ -1,0 +1,974 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sắc bột trăm năm: Khi tò he không chịu nằm yên trong ký ức | eMagazine 12.2026</title>
+  <meta name="description" content="eMagazine Sắc bột trăm năm: Khi tò he không chịu nằm im trong ký ức — hành trình từ làng nghề Xuân La đến nghệ thuật đương đại." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Be+Vietnam+Pro:wght@500;600;700&family=Dancing+Script:wght@700&family=Lora:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@600;700;800&family=Oswald:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" role="progressbar" aria-label="Tiến độ đọc bài" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <!-- Compact Corner Quick-Jump Chapter Menu (never obscures content) -->
+  <nav class="quick-nav" id="quickNav" aria-label="Điều hướng nhanh 5 chương">
+    <div class="quick-nav__panel" id="quickNavPanel" aria-hidden="true">
+      <div class="quick-nav__header">MỤC LỤC</div>
+      <ul class="quick-nav__list">
+        <li>
+          <a href="#chuong-1" class="quick-nav__link" data-chapter="chuong-1">
+            <span class="quick-nav__num">01</span>
+            <span>Nơi khởi nguồn</span>
+          </a>
+        </li>
+        <li>
+          <a href="#chuong-2" class="quick-nav__link" data-chapter="chuong-2">
+            <span class="quick-nav__num">02</span>
+            <span>Thổi hồn sắc bột</span>
+          </a>
+        </li>
+        <li>
+          <a href="#chuong-3" class="quick-nav__link" data-chapter="chuong-3">
+            <span class="quick-nav__num">03</span>
+            <span>Cú “F5” đương đại</span>
+          </a>
+        </li>
+        <li>
+          <a href="#chuong-4" class="quick-nav__link" data-chapter="chuong-4">
+            <span class="quick-nav__num">04</span>
+            <span>Thế giới nghệ thuật</span>
+          </a>
+        </li>
+        <li>
+          <a href="#chuong-5" class="quick-nav__link" data-chapter="chuong-5">
+            <span class="quick-nav__num">05</span>
+            <span>Sống cùng thời đại</span>
+          </a>
+        </li>
+      </ul>
+      <button class="quick-nav__top" id="scrollTopBtn" type="button">
+        ↑ Về đầu trang
+      </button>
+    </div>
+
+    <button
+      class="quick-nav__toggle"
+      id="quickNavToggle"
+      type="button"
+      aria-expanded="false"
+      aria-controls="quickNavPanel"
+      title="Mục lục 5 chương"
+      aria-label="Mở mục lục 5 chương"
+    >
+      <span class="quick-nav__badge-num" id="quickNavCurrent">01</span>
+      <svg class="quick-nav__icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true">
+        <line x1="4" y1="7" x2="20" y2="7" />
+        <line x1="4" y1="12" x2="20" y2="12" />
+        <line x1="4" y1="17" x2="20" y2="17" />
+      </svg>
+    </button>
+  </nav>
+
+  <main class="emag">
+    <!-- ==================== HERO SECTION ==================== -->
+    <header class="hero" id="top">
+      <!-- Full-bleed background bands (crimson 0..1080 + fade 1080..1487) -->
+      <div class="hero__bg" aria-hidden="true">
+        <div class="hero__bg-crimson"></div>
+        <div class="hero__bg-fade"></div>
+      </div>
+
+      <!-- Exact 1920x1487 Figma Hero Stage -->
+      <div class="hero__canvas">
+        <!-- Cloud 1: Top-Right (behind Tò he) -->
+        <div class="cloud cloud--hero-tr" data-cloud-speed="0.05" data-cloud-dir="1" aria-hidden="true">
+          <div class="cloud__flip">
+            <div class="cloud__crop cloud__crop--1">
+              <img src="Emagazine/images/c4224f4eeb0a278d9e8023ce7da91bfa2fe05cd7.png" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud 3: Bottom-Right (spanning crimson into gradient, behind Tò he) -->
+        <div class="cloud cloud--hero-br" data-cloud-speed="0.07" data-cloud-dir="1" aria-hidden="true">
+          <div class="cloud__flip">
+            <div class="cloud__crop cloud__crop--3">
+              <img src="Emagazine/images/c4224f4eeb0a278d9e8023ce7da91bfa2fe05cd7.png" alt="" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Left Editorial Titles -->
+        <div class="hero__content">
+          <div class="hero__badge reveal">
+            <span>eMagazine | 2026</span>
+          </div>
+          <p class="hero__kicker reveal">Sắc bột trăm năm</p>
+          <h1 class="hero__title reveal">KHI TÒ HE KHÔNG CHỊU NẰM IM TRONG KÝ ỨC</h1>
+        </div>
+
+        <!-- Right Hero Tò He Artwork -->
+        <figure class="hero__figure reveal">
+          <img
+            src="Emagazine/images/b2bc2d9b723df8e80bde211c2788a3a24542833b.png"
+            alt="Những con tò he dân gian rực rỡ sắc màu cắm trên que tre"
+            class="hero__art lightbox-trigger"
+            data-caption="Sắc bột trăm năm — những con tò he truyền thống trên que tre"
+          />
+        </figure>
+
+        <!-- Cloud 2: Bottom-Left (in front of crimson & gradient fade) -->
+        <div class="cloud cloud--hero-bl" data-cloud-speed="0.08" data-cloud-dir="-1" aria-hidden="true">
+          <div class="cloud__flip">
+            <div class="cloud__crop cloud__crop--2">
+              <img src="Emagazine/images/c4224f4eeb0a278d9e8023ce7da91bfa2fe05cd7.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== LIGHT CREAM ZONE (INTRO -> CH 03) ==================== -->
+    <div class="zone-light">
+      <!-- INTRO / SAPO -->
+      <section class="intro-section">
+        <div class="editorial-col">
+          <p class="body-text reveal">
+            Từ những nắm bột gạo nơi làng quê đến những nhân vật bước ra từ màn hình, tò he đã đi qua nhiều thế hệ bằng đôi bàn tay khéo léo của người làm nghề. Giữa một tuổi thơ ngày càng gắn với công nghệ, món đồ chơi dân gian ấy vẫn tìm cách hiện diện, bằng những hình hài mới, những trải nghiệm văn hóa và cả ngôn ngữ của nghệ thuật đương đại.
+          </p>
+          <p class="body-text reveal">
+            Giữa nhịp sống nhộn nhịp, khi dòng người vẫn vội vã đi qua, khi những món đồ chơi ngày càng đa dạng và những màn hình rực sáng dễ dàng níu giữ ánh nhìn, đôi khi ta lại muốn dừng chân trước một góc hàng nhỏ. Không cần sân khấu lớn hay những vật liệu cầu kỳ, bên chiếc khay đựng những nắm bột đủ màu, người thợ lặng lẽ bày ra một thế giới nhỏ trên những que tre. Chú gà có chiếc mào đỏ tươi, bông hoa vừa hé cánh, nhân vật bước ra từ truyện cổ đứng cạnh những gương mặt hoạt hình quen thuộc. Những con tò he sặc sỡ níu bước vài đứa trẻ, rồi khiến cả người lớn cũng nán lại, cúi xuống nhìn.
+          </p>
+        </div>
+
+        <figure class="wide-media wide-media--intro reveal">
+          <img
+            src="Emagazine/images/ed649eae59f5d4658e95c0379bac1568e986426b.png"
+            alt="Góc hàng tò he và đôi bàn tay người thợ đang nặn hình trên que tre"
+            class="lightbox-trigger"
+            data-caption="Thế giới sắc màu nhỏ bé hiện ra qua từng cử động khéo léo của người thợ nặn tò he"
+          />
+        </figure>
+
+        <div class="editorial-col">
+          <p class="body-text reveal">
+            Niềm vui bắt đầu từ lúc món đồ chơi còn chưa thành hình. Đứa trẻ chọn màu, gọi tên nhân vật mình thích rồi dõi theo từng cử động của người thợ. Nắm bột được ngắt ra, vê tròn, miết mỏng; từng bộ phận được ghép lại, thêm đôi mắt, chỉnh một dáng đứng. Chỉ từ vài sắc bột, một hình hài quen thuộc dần hiện ra.
+          </p>
+          <p class="body-text reveal">
+            Với người từng lớn lên cùng tò he, khoảnh khắc ấy có thể gợi về những phiên chợ, ngày hội hay món quà nhỏ được nâng niu suốt đường về. Đến một ngày đứng trước gánh hàng cùng một đứa trẻ khác, họ lại bắt gặp ánh mắt háo hức của chính mình thuở trước.
+          </p>
+        </div>
+
+        <blockquote class="pull-quote pull-quote--light pull-quote--regular reveal">
+          <span class="pull-quote__mark" aria-hidden="true">“</span>
+          <p class="pull-quote__text">Một ký ức cũ được đánh thức, cũng là lúc một ký ức mới bắt đầu.</p>
+          <span class="pull-quote__mark" aria-hidden="true">”</span>
+        </blockquote>
+      </section>
+
+      <!-- ==================== CHƯƠNG 01 ==================== -->
+      <section class="chapter" id="chuong-1">
+        <header class="chapter-header reveal">
+          <div class="chapter-header__mascot chapter-header__mascot--left mascot-ch1-l" aria-hidden="true">
+            <img src="Emagazine/images/4204af3dacb904a4f85543e8b7ded2cf24a953d2.png" alt="" />
+          </div>
+
+          <div class="chapter-header__center">
+            <div class="chapter-header__top">
+              <span class="chapter-header__meta">eMagazine</span>
+              <div class="chapter-header__badge">
+                <img src="Emagazine/images/41306f654d48321984edec9e626c0dd8319a7dbc.png" alt="" aria-hidden="true" />
+                <span class="chapter-header__num">01</span>
+              </div>
+              <span class="chapter-header__meta">12.2026</span>
+            </div>
+            <h2 class="chapter-header__title">
+              <span class="chapter-header__line1">NƠI KHỞI NGUỒN</span>
+              <span class="chapter-header__line2">CỦA NHỮNG BỘT MÀU</span>
+            </h2>
+            <div class="chapter-header__flourish" aria-hidden="true">
+              <img src="Emagazine/images/c8930281a21853fa7e1af4ab06060e4d90dd3fda.png" alt="" />
+            </div>
+          </div>
+
+          <div class="chapter-header__mascot chapter-header__mascot--right mascot-ch1-r" aria-hidden="true">
+            <img src="Emagazine/images/4204af3dacb904a4f85543e8b7ded2cf24a953d2.png" alt="" />
+          </div>
+        </header>
+
+        <!-- Bản đồ Làng Xuân La, Hà Nội -->
+        <div class="map-callout reveal">
+          <div class="map-callout__canvas">
+            <img
+              src="Emagazine/images/4006c75b7f6b35173214f671b452e716bf2f3a66.png"
+              alt="Bản đồ Hà Nội đánh dấu vị trí làng Xuân La, Phú Xuyên"
+              class="map-callout__map lightbox-trigger"
+              data-caption="Làng Xuân La, Phú Xuyên, Hà Nội — cái nôi của nghề nặn tò he trăm năm"
+            />
+            <svg class="map-callout__line" viewBox="0 0 418 151" fill="none" aria-hidden="true">
+              <path d="M 0 150 L 412.5 150 L 412.5 8" stroke="#E4161A" stroke-width="3" />
+              <circle cx="412.5" cy="5.5" r="5.5" fill="#E4161A" />
+            </svg>
+            <div class="map-callout__label">Làng Xuân La, Hà Nội</div>
+          </div>
+        </div>
+
+        <div class="editorial-col">
+          <p class="body-text reveal">
+            Từ những góc hàng nhỏ giữa phố đông, lần theo dấu chân người làm tò he, câu chuyện đưa ta về làng Xuân La, vùng đất Phú Xuyên, Hà Nội - nơi nghề nặn bột đã gắn bó với đời sống người dân qua hàng trăm năm. Ở đó, thứ nguyên liệu quen thuộc trong đời sống hằng ngày đã trở thành chất liệu cho một nghề thủ công độc đáo. Bột gạo qua bàn tay người thợ mang hình chim muông, hoa lá, rồi hóa thành những nhân vật trong truyện kể. Những điều gần gũi với làng quê được thu nhỏ, thêm màu sắc và trao vào tay trẻ nhỏ, mở ra một thế giới vừa thân quen vừa mới lạ.
+          </p>
+        </div>
+
+        <!-- Xuân La Feature Banner -->
+        <figure class="wide-media wide-media--xuanla reveal">
+          <img
+            src="Emagazine/images/a535f59f505850df4b6d29274ef83d02b3891046.png"
+            alt="Xuân La — Cái nôi của nghề nặn tò he"
+            class="lightbox-trigger"
+            data-caption="Xuân La — cái nôi của nghề nặn tò he Việt Nam"
+          />
+        </figure>
+
+        <!-- Graphic Title: Tên gọi tò he bắt đầu từ đâu? -->
+        <figure class="graphic-title graphic-title--origin reveal">
+          <img
+            src="Emagazine/images/62b18a12c0214e71210b941f037cd34202d8815d.png"
+            alt="Tên gọi tò he bắt đầu từ đâu?"
+          />
+        </figure>
+
+        <!-- Origin 01 & 02 -->
+        <div class="origin-stories">
+          <article class="origin-row origin-row--1 reveal">
+            <div class="origin-row__content">
+              <div class="origin-row__head origin-row__head--teal">
+                <span class="origin-row__num">01</span>
+                <span class="origin-row__bar" aria-hidden="true"></span>
+                <h3 class="origin-row__title">TÊN GỌI SƠ KHAI</h3>
+              </div>
+              <p class="body-text">
+                Trước khi được biết đến rộng rãi với tên gọi tò he, những hình nặn ấy từng mang những cái tên mộc mạc như <strong class="hl-teal">“con giống bột”</strong>, <strong class="hl-teal">“bánh chim cò”</strong>. Cách gọi gắn ngay với chất liệu làm nên món đồ chơi và hình dáng mà người thợ tạo ra. Những con chim, con cò bằng bột theo người dân Xuân La đến hội làng, trở thành món quà nhỏ trong những cuộc vui.
+              </p>
+            </div>
+            <div class="origin-row__visual">
+              <img
+                src="Emagazine/images/8cd8ddf7b3c59123e86279fd220d42466ee27828.png"
+                alt="Minh họa con giống bột truyền thống"
+                class="origin-img--1"
+              />
+            </div>
+          </article>
+
+          <article class="origin-row origin-row--2 reveal">
+            <div class="origin-row__visual">
+              <img
+                src="Emagazine/images/e35fc0e81235a21c6de2346e13c4a3a5cc4d4d10.png"
+                alt="Minh họa chiếc kèn ống gắn trên tò he xưa"
+                class="origin-img--2"
+              />
+            </div>
+            <div class="origin-row__content">
+              <div class="origin-row__head origin-row__head--red">
+                <span class="origin-row__num">02</span>
+                <span class="origin-row__bar" aria-hidden="true"></span>
+                <h3 class="origin-row__title">GIAI THOẠI TỪ TIẾNG KÈN</h3>
+              </div>
+              <p class="body-text">
+                Theo lời kể của người thợ Nguyễn Văn Kính, quê Xuân La, những sản phẩm trước kia được gắn với một chiếc kèn ống, đầu kèn có quét chút mạch nha. Khi thổi, tiếng kèn phát ra âm thanh <strong class="hl-gold">“tò te”;</strong> cách gọi ấy dần được đọc chệch thành <strong class="hl-red">“tò he”</strong>. Trong cách lý giải dân gian này, tên món đồ chơi bắt đầu từ chính âm thanh của nó. Hai tiếng ngắn gọn, vui tai trở nên thân thuộc, lưu giữ một dấu vết về hình thức của món đồ chơi thuở trước.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Deep Teal Feature Band: Những chuyến đi mang theo sắc màu dân gian -->
+        <div class="journey-band">
+          <div class="journey-band__grid">
+            <div class="journey-band__left">
+              <h3 class="journey-band__title reveal">Những chuyến đi mang theo sắc màu dân gian</h3>
+              <div class="journey-band__rule reveal" aria-hidden="true"></div>
+              <p class="journey-band__text reveal">
+                Từ làng nghề, tò he theo người thợ đến phiên chợ, hội làng, cổng trường và những dịp lễ Tết. Mỗi nơi dừng chân là một cuộc gặp với những người xem mới. Bên cạnh các con vật gần gũi, hình tượng Thánh Gióng, chú Cuội hay Tôn Ngộ Không gợi mở những câu chuyện mà trẻ nhỏ có thể nhận ra qua hình dáng, màu sắc và lời kể của người thợ.
+              </p>
+              <figure class="journey-band__photo journey-band__photo--bl reveal">
+                <img
+                  src="Emagazine/images/42ce72b07054e89dfbab12f2e8fb3ad73bd3ce4a.jpg"
+                  alt="Nghệ nhân hướng dẫn trẻ nhỏ nặn tò he trong ngày hội"
+                  class="lightbox-trigger"
+                  data-caption="Nghệ nhân hướng dẫn trẻ em tự tay nặn tò he trong các lễ hội văn hóa"
+                />
+              </figure>
+            </div>
+
+            <div class="journey-band__right">
+              <figure class="journey-band__photo journey-band__photo--tr reveal">
+                <img
+                  src="Emagazine/images/e38c7f6914fba82d386ea26cd30739fe2680ba01.jpg"
+                  alt="Gian hàng trưng bày hàng trăm con tò he sắc màu"
+                  class="lightbox-trigger"
+                  data-caption="Gian hàng tò he rực rỡ sắc màu tại phiên chợ và ngày hội"
+                />
+              </figure>
+              <div class="journey-band__pair">
+                <figure class="journey-band__photo journey-band__photo--sq journey-band__photo--sq-l reveal">
+                  <img
+                    src="Emagazine/images/03496220bfaa3e5329f22779ce37004cd1dc12ba.png"
+                    alt="Những nhân vật tò he cổ tích trên que tre"
+                    class="lightbox-trigger"
+                    data-caption="Các nhân vật dân gian và cổ tích được tạo hình sống động"
+                  />
+                </figure>
+                <figure class="journey-band__photo journey-band__photo--sq reveal">
+                  <img
+                    src="Emagazine/images/377f0a63923c4174fbd5e01178d48d052e0b4c1b.jpg"
+                    alt="Tò he con giống sắc màu rực rỡ"
+                    class="lightbox-trigger"
+                    data-caption="Tò he mang sắc màu rực rỡ theo chân nghệ nhân đi khắp mọi miền"
+                  />
+                </figure>
+              </div>
+              <p class="journey-band__text journey-band__text--right reveal">
+                Qua nhiều thế hệ, nghề nặn tò he được gìn giữ bằng sự truyền dạy trong gia đình, bằng việc người đi sau học kỹ năng của người đi trước. Câu chuyện nguồn gốc vì thế còn hiện diện trong những động tác làm nghề: cách chuẩn bị bột, lựa màu đến kỹ năng tạo hình. Từ những hình chim cò mộc mạc đến thế giới nhân vật ngày càng phong phú, mỗi sản phẩm đều bắt đầu bằng một nắm bột và đôi bàn tay. Chính ở đó, hành trình nên hình của tò he tiếp tục được kể.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CHƯƠNG 02 ==================== -->
+      <section class="chapter" id="chuong-2">
+        <header class="chapter-header reveal">
+          <div class="chapter-header__mascot chapter-header__mascot--left mascot-ch2-l" aria-hidden="true">
+            <img src="Emagazine/images/060d5a7409aa1e75dc29a86fbf1a48549be4e0a0.png" alt="" />
+          </div>
+
+          <div class="chapter-header__center">
+            <div class="chapter-header__top">
+              <span class="chapter-header__meta">eMagazine</span>
+              <div class="chapter-header__badge">
+                <img src="Emagazine/images/41306f654d48321984edec9e626c0dd8319a7dbc.png" alt="" aria-hidden="true" />
+                <span class="chapter-header__num">02</span>
+              </div>
+              <span class="chapter-header__meta">12.2026</span>
+            </div>
+            <h2 class="chapter-header__title">
+              <span class="chapter-header__line1">THỔI HỒN VÀO</span>
+              <span class="chapter-header__line2">TỪNG SẮC BỘT</span>
+            </h2>
+            <div class="chapter-header__flourish" aria-hidden="true">
+              <img src="Emagazine/images/c8930281a21853fa7e1af4ab06060e4d90dd3fda.png" alt="" />
+            </div>
+          </div>
+
+          <div class="chapter-header__mascot chapter-header__mascot--right mascot-ch2-r" aria-hidden="true">
+            <img src="Emagazine/images/060d5a7409aa1e75dc29a86fbf1a48549be4e0a0.png" alt="" />
+          </div>
+        </header>
+
+        <div class="editorial-col">
+          <p class="body-text reveal">
+            Đằng sau mỗi con tò he bé nhỏ, rực rỡ sắc màu là cả một hành trình tỉ mỉ của đôi bàn tay và sự kiên nhẫn. Không cần đến khuôn đúc cầu kỳ, người thợ gửi gắm trọn vẹn sự tinh tế cùng hơi thở văn hóa dân gian qua từng công đoạn nối tiếp nhau, biến những nắm bột gạo giản dị thành thế giới nhân vật sống động.
+          </p>
+        </div>
+
+        <!-- Calligraphy Divider -->
+        <figure class="script-divider reveal">
+          <img src="Emagazine/images/537c7a3edc58c110000d0e9c54e7d0a5ed9c9d6d.png" alt="Quy trình làm tò he" />
+        </figure>
+
+        <!-- 3 Craft Columns -->
+        <div class="craft-columns">
+          <article class="craft-card craft-card--teal reveal">
+            <div class="craft-card__num">01</div>
+            <h3 class="craft-card__title">CHUẨN BỊ BỘT</h3>
+            <p class="body-text">
+              Nguyên liệu làm nên tò he mộc mạc mà cầu kỳ: gạo tẻ, gạo nếp, nước, màu nhuộm cùng bộ dụng cụ giản đơn gồm que tre, dao nhỏ và chiếc lược tạo vân. Gạo được pha theo tỷ lệ riêng, ngâm kỹ, xay nhuyễn rồi gạn bớt nước. Khối bột sau đó đem hấp hoặc luộc chín, rồi nhào thật đều tay cho đến khi dẻo, mịn và đủ độ kết dính.
+            </p>
+          </article>
+
+          <article class="craft-card craft-card--red reveal">
+            <div class="craft-card__num">02</div>
+            <h3 class="craft-card__title">PHỐI MÀU</h3>
+            <p class="body-text">
+              Khối bột trắng được chia nhỏ để nhuộm sắc. Theo lối xưa, người thợ mượn màu từ chính cây cỏ quanh nhà như vàng của nghệ, đỏ của rau dền, xanh của lá riềng; ngày nay có thêm sự hỗ trợ của màu thực phẩm an toàn. Từ những gam màu cơ bản, đôi tay khéo léo tiếp tục pha trộn để tạo nên đủ mọi sắc độ phù hợp cho từng hình nặn.
+            </p>
+          </article>
+
+          <article class="craft-card craft-card--gold reveal">
+            <div class="craft-card__num">03</div>
+            <h3 class="craft-card__title">TẠO HÌNH</h3>
+            <p class="body-text">
+              Từng mẩu bột nhỏ được vê tròn, kéo dài hay miết mỏng rồi ghép khéo léo lên đầu que tre. Khi dáng hình chính đã thành khuôn, người thợ tỉ mỉ điểm thêm đôi mắt, tà áo, chiếc mào hay cánh hoa, cân chỉnh từng đường nét để nhân vật trở nên có hồn và sinh động.
+            </p>
+          </article>
+        </div>
+
+        <!-- Curved Photo Banner + 3 Overlapping Circles -->
+        <div class="curved-showcase reveal">
+          <svg class="svg-defs" width="0" height="0" aria-hidden="true">
+            <defs>
+              <clipPath id="curvedBannerClip" clipPathUnits="objectBoundingBox">
+                <path d="M 0 0 L 1 0 L 1 0.532 C 0.7805 1.139 0.2253 1.172 0 0.532 L 0 0 Z" />
+              </clipPath>
+            </defs>
+          </svg>
+
+          <div class="curved-showcase__banner">
+            <img
+              src="Emagazine/images/10853006f528a0e409ff0042b4ff5e39b1e1c9ee.png"
+              alt="Cận cảnh những chú lân tò he đầy sắc màu"
+              class="lightbox-trigger"
+              data-caption="Những hình nặn đầu lân tò he tinh xảo và rực rỡ sắc màu"
+            />
+          </div>
+
+          <div class="curved-showcase__circles">
+            <figure class="showcase-circle showcase-circle--left reveal">
+              <img
+                src="Emagazine/images/036a611d13698ce1326aaea9ee8b4d57bde80aa1.png"
+                alt="Các khối bột gạo đã pha màu rực rỡ"
+                class="lightbox-trigger"
+                data-caption="Khối bột gạo dẻo mịn sau khi phối màu tự nhiên"
+              />
+            </figure>
+            <figure class="showcase-circle showcase-circle--center reveal">
+              <img
+                src="Emagazine/images/c375fdadf961d23a06214060abd1ae55518986f8.png"
+                alt="Bàn tay nghệ nhân nhào nặn tạo hình từ bột gạo"
+                class="lightbox-trigger"
+                data-caption="Đôi bàn tay khéo léo vê tròn, nhào nặn từng mẩu bột"
+              />
+            </figure>
+            <figure class="showcase-circle showcase-circle--right reveal">
+              <img
+                src="Emagazine/images/6868842a4e29e6443272f6ebc08f89c0f0adb467.png"
+                alt="Tỉ mỉ gắn chi tiết tò he trên đầu que tre"
+                class="lightbox-trigger"
+                data-caption="Hoàn thiện đường nét tinh tế cho nhân vật trên que tre"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <!-- Graphic Title: Các bước tạo hình tò he -->
+        <figure class="graphic-title graphic-title--steps reveal">
+          <img
+            src="Emagazine/images/e9d7b61e0be212f223c8ebcd6dffa786cab1728d.png"
+            alt="Các bước tạo hình tò he"
+          />
+        </figure>
+
+        <!-- 5-Step Zigzag Process Timeline (Exact Figma 1388x1852 symmetrical layout + Scroll-drawn curved dashed red arrows) -->
+        <div class="steps-stage" id="stepsStage">
+          <!-- Desktop Scroll-Drawn Curved Red Dashed Arrows Overlay -->
+          <svg class="steps-arrows-svg" viewBox="0 0 1388 1852" fill="none" aria-hidden="true">
+            <defs>
+              <mask id="arrowMask1" maskUnits="userSpaceOnUse" x="0" y="0" width="1388" height="1852">
+                <path class="arrow-mask-path" data-arrow="1" d="M 718 122 C 884 156, 932 252, 888 386" stroke="#ffffff" stroke-width="34" stroke-linecap="butt" fill="none" />
+              </mask>
+              <mask id="arrowMask2" maskUnits="userSpaceOnUse" x="0" y="0" width="1388" height="1852">
+                <path class="arrow-mask-path" data-arrow="2" d="M 670 536 C 504 570, 456 666, 500 800" stroke="#ffffff" stroke-width="34" stroke-linecap="butt" fill="none" />
+              </mask>
+              <mask id="arrowMask3" maskUnits="userSpaceOnUse" x="0" y="0" width="1388" height="1852">
+                <path class="arrow-mask-path" data-arrow="3" d="M 718 946 C 884 980, 932 1076, 888 1210" stroke="#ffffff" stroke-width="34" stroke-linecap="butt" fill="none" />
+              </mask>
+              <mask id="arrowMask4" maskUnits="userSpaceOnUse" x="0" y="0" width="1388" height="1852">
+                <path class="arrow-mask-path" data-arrow="4" d="M 670 1358 C 504 1392, 456 1488, 500 1622" stroke="#ffffff" stroke-width="34" stroke-linecap="butt" fill="none" />
+              </mask>
+            </defs>
+
+            <!-- Arrow 1: Step 1 -> Step 2 -->
+            <g class="scroll-arrow-group" data-arrow-group="1">
+              <path class="step-arrow-dash" d="M 718 122 C 884 156, 932 252, 888 386" stroke="#E43B34" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="22 14" mask="url(#arrowMask1)" />
+              <polygon class="step-arrow-head" data-arrow-head="1" points="16,0 -13,-14 -13,14" fill="#E43B34" opacity="0" />
+            </g>
+
+            <!-- Arrow 2: Step 2 -> Step 3 -->
+            <g class="scroll-arrow-group" data-arrow-group="2">
+              <path class="step-arrow-dash" d="M 670 536 C 504 570, 456 666, 500 800" stroke="#E43B34" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="22 14" mask="url(#arrowMask2)" />
+              <polygon class="step-arrow-head" data-arrow-head="2" points="16,0 -13,-14 -13,14" fill="#E43B34" opacity="0" />
+            </g>
+
+            <!-- Arrow 3: Step 3 -> Step 4 -->
+            <g class="scroll-arrow-group" data-arrow-group="3">
+              <path class="step-arrow-dash" d="M 718 946 C 884 980, 932 1076, 888 1210" stroke="#E43B34" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="22 14" mask="url(#arrowMask3)" />
+              <polygon class="step-arrow-head" data-arrow-head="3" points="16,0 -13,-14 -13,14" fill="#E43B34" opacity="0" />
+            </g>
+
+            <!-- Arrow 4: Step 4 -> Step 5 -->
+            <g class="scroll-arrow-group" data-arrow-group="4">
+              <path class="step-arrow-dash" d="M 670 1358 C 504 1392, 456 1488, 500 1622" stroke="#E43B34" stroke-width="7.5" stroke-linecap="round" stroke-dasharray="22 14" mask="url(#arrowMask4)" />
+              <polygon class="step-arrow-head" data-arrow-head="4" points="16,0 -13,-14 -13,14" fill="#E43B34" opacity="0" />
+            </g>
+          </svg>
+
+          <!-- Step 1 -->
+          <div class="step-item step-item--1 step-item--left step-item--teal reveal">
+            <div class="step-item__text">
+              <h3 class="step-item__title">Bước 1. Tạo hình khối cơ bản</h3>
+              <p class="body-text">Vo tròn, vê dài, ép dẹt hoặc kéo bột để tạo các hình khối chính của mẫu tò he</p>
+            </div>
+            <span class="step-item__bar" aria-hidden="true"></span>
+            <figure class="step-item__circle">
+              <img
+                src="Emagazine/images/eb96d9df093a02181b4ac7796bdf54cf2b482eb6.png"
+                alt="Bước 1: Tạo hình khối cơ bản"
+                class="lightbox-trigger"
+                data-caption="Bước 1: Vo tròn, vê dài, ép dẹt tạo hình khối cơ bản"
+              />
+            </figure>
+          </div>
+
+          <!-- Mobile Arrow 1 -> 2 -->
+          <svg class="step-arrow-mobile" viewBox="0 0 60 72" fill="none" aria-hidden="true">
+            <defs>
+              <mask id="mobArrowMask1" maskUnits="userSpaceOnUse" x="-10" y="-10" width="80" height="92">
+                <path class="mob-arrow-mask" d="M 22 4 C 44 20, 44 46, 30 60" stroke="#ffffff" stroke-width="18" stroke-linecap="butt" fill="none" />
+              </mask>
+            </defs>
+            <path d="M 22 4 C 44 20, 44 46, 30 60" stroke="#E43B34" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6" mask="url(#mobArrowMask1)" />
+            <polygon class="mob-arrow-head" points="8,0 -7,-7 -7,7" fill="#E43B34" opacity="0" />
+          </svg>
+
+          <!-- Step 2 -->
+          <div class="step-item step-item--2 step-item--right step-item--gold reveal">
+            <figure class="step-item__circle step-item__circle--step2">
+              <img
+                src="Emagazine/images/28f4ccdafeab7b0583a40e29f3e3c87c69a9db69.png"
+                alt="Bước 2: Dựng hình trên que tre"
+                class="lightbox-trigger"
+                data-caption="Bước 2: Ghép các khối bột chính lên que tre, định hình tỷ lệ"
+              />
+            </figure>
+            <span class="step-item__bar" aria-hidden="true"></span>
+            <div class="step-item__text">
+              <h3 class="step-item__title">Bước 2. Dựng hình</h3>
+              <p class="body-text">Ghép các khối bột chính lên que tre, định hình cấu trúc, tỷ lệ và dáng tổng thể</p>
+            </div>
+          </div>
+
+          <!-- Mobile Arrow 2 -> 3 -->
+          <svg class="step-arrow-mobile" viewBox="0 0 60 72" fill="none" aria-hidden="true">
+            <defs>
+              <mask id="mobArrowMask2" maskUnits="userSpaceOnUse" x="-10" y="-10" width="80" height="92">
+                <path class="mob-arrow-mask" d="M 38 4 C 16 20, 16 46, 30 60" stroke="#ffffff" stroke-width="18" stroke-linecap="butt" fill="none" />
+              </mask>
+            </defs>
+            <path d="M 38 4 C 16 20, 16 46, 30 60" stroke="#E43B34" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6" mask="url(#mobArrowMask2)" />
+            <polygon class="mob-arrow-head" points="8,0 -7,-7 -7,7" fill="#E43B34" opacity="0" />
+          </svg>
+
+          <!-- Step 3 -->
+          <div class="step-item step-item--3 step-item--left step-item--red reveal">
+            <div class="step-item__text">
+              <h3 class="step-item__title">Bước 3. Nặn và ghép chi tiết</h3>
+              <p class="body-text">Tạo các bộ phận nhỏ như mắt, mũi, tay, chân và phụ kiện, sau đó gắn vào hình khối chính</p>
+            </div>
+            <span class="step-item__bar" aria-hidden="true"></span>
+            <figure class="step-item__circle">
+              <img
+                src="Emagazine/images/c22be3b73eb910b54320fb8b6e1a58897388d090.png"
+                alt="Bước 3: Nặn và ghép chi tiết nhỏ"
+                class="lightbox-trigger"
+                data-caption="Bước 3: Tạo các bộ phận nhỏ và gắn lên hình khối chính"
+              />
+            </figure>
+          </div>
+
+          <!-- Mobile Arrow 3 -> 4 -->
+          <svg class="step-arrow-mobile" viewBox="0 0 60 72" fill="none" aria-hidden="true">
+            <defs>
+              <mask id="mobArrowMask3" maskUnits="userSpaceOnUse" x="-10" y="-10" width="80" height="92">
+                <path class="mob-arrow-mask" d="M 22 4 C 44 20, 44 46, 30 60" stroke="#ffffff" stroke-width="18" stroke-linecap="butt" fill="none" />
+              </mask>
+            </defs>
+            <path d="M 22 4 C 44 20, 44 46, 30 60" stroke="#E43B34" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6" mask="url(#mobArrowMask3)" />
+            <polygon class="mob-arrow-head" points="8,0 -7,-7 -7,7" fill="#E43B34" opacity="0" />
+          </svg>
+
+          <!-- Step 4 -->
+          <div class="step-item step-item--4 step-item--right step-item--teal reveal">
+            <figure class="step-item__circle">
+              <img
+                src="Emagazine/images/c0d030f84203ab5ff4bd21325334267ee1555029.png"
+                alt="Bước 4: Tạo nét và hoa văn bằng lược"
+                class="lightbox-trigger"
+                data-caption="Bước 4: Sử dụng dụng cụ nặn để tạo đường nét, họa tiết bề mặt"
+              />
+            </figure>
+            <span class="step-item__bar" aria-hidden="true"></span>
+            <div class="step-item__text">
+              <h3 class="step-item__title">Bước 4. Tạo nét và hoa văn</h3>
+              <p class="body-text">Sử dụng tay hoặc dụng cụ nặn để tạo các đường nét, họa tiết và kết cấu bề mặt</p>
+            </div>
+          </div>
+
+          <!-- Mobile Arrow 4 -> 5 -->
+          <svg class="step-arrow-mobile" viewBox="0 0 60 72" fill="none" aria-hidden="true">
+            <defs>
+              <mask id="mobArrowMask4" maskUnits="userSpaceOnUse" x="-10" y="-10" width="80" height="92">
+                <path class="mob-arrow-mask" d="M 38 4 C 16 20, 16 46, 30 60" stroke="#ffffff" stroke-width="18" stroke-linecap="butt" fill="none" />
+              </mask>
+            </defs>
+            <path d="M 38 4 C 16 20, 16 46, 30 60" stroke="#E43B34" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 6" mask="url(#mobArrowMask4)" />
+            <polygon class="mob-arrow-head" points="8,0 -7,-7 -7,7" fill="#E43B34" opacity="0" />
+          </svg>
+
+          <!-- Step 5 -->
+          <div class="step-item step-item--5 step-item--left step-item--gold reveal">
+            <div class="step-item__text">
+              <h3 class="step-item__title">Bước 5. Hoàn thiện</h3>
+              <p class="body-text">Điều chỉnh hình dáng, làm mịn các điểm nối và hoàn thiện các chi tiết</p>
+            </div>
+            <span class="step-item__bar" aria-hidden="true"></span>
+            <figure class="step-item__circle">
+              <img
+                src="Emagazine/images/32b08cb60565712610c8855f9afa4fbc7366a14e.png"
+                alt="Bước 5: Hoàn thiện mẫu tò he"
+                class="lightbox-trigger"
+                data-caption="Bước 5: Điều chỉnh hình dáng, làm mịn điểm nối và hoàn thiện sản phẩm"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CHƯƠNG 03 ==================== -->
+      <section class="chapter" id="chuong-3">
+        <header class="chapter-header reveal">
+          <div class="chapter-header__mascot chapter-header__mascot--left mascot-ch3-l" aria-hidden="true">
+            <img src="Emagazine/images/da91d56364155364059538e746ac83df81b5aca4.png" alt="" />
+          </div>
+
+          <div class="chapter-header__center">
+            <div class="chapter-header__top">
+              <span class="chapter-header__meta">eMagazine</span>
+              <div class="chapter-header__badge">
+                <img src="Emagazine/images/41306f654d48321984edec9e626c0dd8319a7dbc.png" alt="" aria-hidden="true" />
+                <span class="chapter-header__num">03</span>
+              </div>
+              <span class="chapter-header__meta">12.2026</span>
+            </div>
+            <h2 class="chapter-header__title">
+              <span class="chapter-header__line1">CÚ “F5” GIỮA</span>
+              <span class="chapter-header__line2">NHỊP SỐNG ĐƯƠNG ĐẠI</span>
+            </h2>
+            <div class="chapter-header__flourish" aria-hidden="true">
+              <img src="Emagazine/images/c8930281a21853fa7e1af4ab06060e4d90dd3fda.png" alt="" />
+            </div>
+          </div>
+
+          <div class="chapter-header__mascot chapter-header__mascot--right mascot-ch3-r" aria-hidden="true">
+            <img src="Emagazine/images/da91d56364155364059538e746ac83df81b5aca4.png" alt="" />
+          </div>
+        </header>
+
+        <!-- Alternating Editorial Split Rows -->
+        <div class="split-blocks">
+          <article class="split-row reveal">
+            <div class="split-row__text">
+              <span class="accent-bar accent-bar--gold" aria-hidden="true"></span>
+              <p class="body-text">
+                Đồ chơi công nghiệp ngày càng phong phú, trò chơi điện tử biến hóa không ngừng, còn các nền tảng số mở ra cả một thế giới giải trí rộng lớn ngay trên lòng bàn tay. Giữa vòng xoáy ấy, tò he không chỉ cạnh tranh với đồ chơi hiện đại, mà còn phải đối mặt với khoảng cách ngày càng lớn giữa thế hệ trẻ và không gian phiên chợ quê từng nuôi dưỡng món quà dân gian này.
+              </p>
+            </div>
+            <figure class="split-row__media split-row__media--1">
+              <img
+                src="Emagazine/images/fb19396dcab57ef1f1cc825f15bb6121a3441d35.png"
+                alt="Trẻ nhỏ bên khay bột tò he giữa nhịp sống hiện đại"
+                class="lightbox-trigger"
+                data-caption="Khoảng cách và cơ hội kết nối giữa tò he truyền thống với thế hệ trẻ hiện đại"
+              />
+            </figure>
+          </article>
+
+          <article class="split-row split-row--reverse reveal">
+            <figure class="split-row__media split-row__media--2">
+              <img
+                src="Emagazine/images/e1cc2c4ccb972492183753ae47b606239213e0f0.jpg"
+                alt="Nghệ nhân lớn tuổi miệt mài giữ nghề nặn tò he"
+                class="lightbox-trigger"
+                data-caption="Nỗi trăn trở giữ nghề và tìm người kế nghiệp của các nghệ nhân Xuân La"
+              />
+            </figure>
+            <div class="split-row__text">
+              <span class="accent-bar accent-bar--red" aria-hidden="true"></span>
+              <p class="body-text">
+                Với người làm nghề, nỗi lo mưu sinh và câu chuyện tìm người kế nghiệp càng khiến hành trình giữ nghề thêm chông chênh. Kỹ năng nặn bột không thể thuần thục chỉ sau vài buổi cầm que; đó là kết tinh của quá trình quan sát, rèn tay và thấu hiểu độ dẻo của từng nắm bột. Dẫu vậy, tò he vẫn có một sức hút rất riêng: người xem được tận mắt chứng kiến một món đồ chơi ra đời từ đôi bàn tay người thợ - trải nghiệm trực tiếp khơi gợi trí tò mò và mở ra cơ hội để tò he gặp lại thế hệ trẻ trong một không gian mới.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- Pull Quote 2 -->
+        <blockquote class="pull-quote pull-quote--light pull-quote--wide reveal">
+          <span class="pull-quote__mark" aria-hidden="true">“</span>
+          <p class="pull-quote__text">Liệu những sắc bột dân gian có còn tìm được chỗ đứng trong thế giới tuổi thơ hôm nay?</p>
+          <span class="pull-quote__mark" aria-hidden="true">”</span>
+        </blockquote>
+
+        <div class="editorial-col">
+          <p class="body-text reveal">
+            Nếu Thánh Gióng, chú Cuội hay chú trâu nhỏ từng gắn liền với ký ức của bao thế hệ, thì hôm nay, dưới bàn tay người thợ, tò he còn mang dáng hình của Doraemon, siêu nhân, công chúa Disney và loạt nhân vật hoạt hình mà trẻ nhỏ yêu thích. Sự đổi mới ấy bắt đầu từ cách người làm nghề chịu khó lắng nghe thế giới của những vị khách nhỏ tuổi. Nhân vật có thể bước ra từ màn hình, nhưng khi hiện lên qua từng sắc bột, chúng vẫn giữ trọn dấu ấn của kỹ thuật thủ công truyền thống. Tò he khoác lên mình diện mạo mới để đến gần hơn với trẻ em hôm nay mà không đánh mất cốt lõi vốn có.
+          </p>
+        </div>
+
+        <!-- Bento Union Collage Frame -->
+        <figure class="bento-union reveal">
+          <div class="bento-union__wrap lightbox-trigger"
+               data-src="Emagazine/images/49a132575c241cfa28ce095e064767fa8055d612.png"
+               data-caption="Những nhân vật hoạt hình quen thuộc như Doraemon, siêu nhân được tái hiện qua kỹ thuật nặn tò he truyền thống"
+               role="button" tabindex="0" aria-label="Phóng to ảnh bộ sưu tập tò he nhân vật hiện đại">
+            <svg viewBox="0 0 916 796" class="bento-union__svg" role="img" aria-label="Bộ sưu tập tò he hiện đại eMagazine 12.2026">
+              <defs>
+                <clipPath id="bentoUnionClip">
+                  <rect x="0" y="0" width="561" height="399" rx="24" />
+                  <rect x="590" y="86" width="326" height="448" rx="24" />
+                  <rect x="0" y="423" width="326" height="281" rx="24" />
+                  <rect x="354" y="423" width="206" height="111" rx="24" />
+                  <rect x="354" y="558" width="562" height="224" rx="24" />
+                </clipPath>
+              </defs>
+              <image
+                href="Emagazine/images/49a132575c241cfa28ce095e064767fa8055d612.png"
+                x="0" y="0" width="916" height="782"
+                preserveAspectRatio="xMidYMid slice"
+                clip-path="url(#bentoUnionClip)"
+              />
+              <text x="744" y="56" text-anchor="middle" fill="#029986" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="56">eMagazine</text>
+              <text x="163" y="776" text-anchor="middle" fill="#029986" font-family="'Be Vietnam Pro', sans-serif" font-weight="700" font-size="56">12.2026</text>
+            </svg>
+          </div>
+        </figure>
+      </section>
+
+      <!-- Cream to Deep Jade Transition Gradient (exact Figma Rectangle 17) -->
+      <div class="zone-transition" aria-hidden="true"></div>
+    </div>
+
+    <!-- ==================== DARK TEAL ZONE (CH 04 & CH 05) ==================== -->
+    <div class="zone-teal">
+      <!-- ==================== CHƯƠNG 04 ==================== -->
+      <section class="chapter chapter--dark chapter--ch4" id="chuong-4">
+        <header class="chapter-header chapter-header--dark reveal">
+          <div class="chapter-header__mascot chapter-header__mascot--left mascot-ch4-l" aria-hidden="true">
+            <img src="Emagazine/images/13bb60bfbc375777773e21393c4a7198315d1cb2.png" alt="" />
+          </div>
+
+          <div class="chapter-header__center">
+            <div class="chapter-header__top">
+              <span class="chapter-header__meta">eMagazine</span>
+              <div class="chapter-header__badge">
+                <img src="Emagazine/images/41306f654d48321984edec9e626c0dd8319a7dbc.png" alt="" aria-hidden="true" />
+                <span class="chapter-header__num">04</span>
+              </div>
+              <span class="chapter-header__meta">12.2026</span>
+            </div>
+            <h2 class="chapter-header__title">
+              <span class="chapter-header__line1">TÒ HE BƯỚC VÀO</span>
+              <span class="chapter-header__line2">THẾ GIỚI NGHỆ THUẬT</span>
+            </h2>
+            <div class="chapter-header__flourish" aria-hidden="true">
+              <img src="Emagazine/images/c8930281a21853fa7e1af4ab06060e4d90dd3fda.png" alt="" />
+            </div>
+          </div>
+
+          <div class="chapter-header__mascot chapter-header__mascot--right mascot-ch4-r" aria-hidden="true">
+            <img src="Emagazine/images/13bb60bfbc375777773e21393c4a7198315d1cb2.png" alt="" />
+          </div>
+        </header>
+
+        <div class="editorial-col">
+          <p class="body-text body-text--light reveal">
+            Không còn gói gọn trong những phiên chợ quê hay góc sân đình ngày hội, những khối bột sắc màu của làng nghề truyền thống đang dần tìm thấy một không gian biểu đạt mới: âm nhạc và nghệ thuật thị giác. Khi chất liệu dân gian bước vào sáng tạo đương đại, tò he không chỉ gợi nhắc ký ức tuổi thơ mà còn trở thành nguồn cảm hứng để người nghệ sĩ kể những câu chuyện văn hóa gần gũi với công chúng hôm nay.
+          </p>
+        </div>
+
+        <!-- MV Key Visual Composition -->
+        <div class="mv-artwork reveal">
+          <div class="mv-artwork__stage">
+            <img
+              src="Emagazine/images/188d074d52c71da78ac2a60ec8a84e2443666b8d.png"
+              alt="Tạo hình sân khấu tò he trong MV Có Công Mài Sắc của Ngô Lan Hương"
+              class="mv-artwork__main lightbox-trigger"
+              data-caption="Hình ảnh sân khấu dân gian lấy cảm hứng từ tò he trong MV Có Công Mài “Sắc”"
+            />
+            <div class="mv-artwork__logo" aria-hidden="true">
+              <img src="Emagazine/images/2934efef300e44342aab5ce20d1247ae14f75c67.png" alt="Logo MV Có Công Mài Sắc" />
+            </div>
+          </div>
+        </div>
+
+        <!-- MV Editorial Collage Grid (Exact Figma 1152x1019 interlocking layout) -->
+        <div class="mv-collage">
+          <figure class="mv-card mv-card--hero reveal">
+            <img
+              src="Emagazine/images/282eeb0fa5753d194de7154a951db42b90af6e32.png"
+              alt="Cảnh quay chàng trai bán tò he và cô gái trong MV Có Công Mài Sắc"
+              class="lightbox-trigger"
+              data-caption="Câu chuyện giàu chất thơ giữa chàng trai bán tò he và cô gái hóa thân từ hình nặn"
+            />
+          </figure>
+
+          <p class="mv-collage__text mv-collage__text--tr reveal">
+            Trong MV <em>Có Công Mài "Sắc"</em> của ca sĩ Ngô Lan Hương, tò he bước vào một câu chuyện giàu chất thơ: chàng trai bán tò he và cô gái hóa thân từ chính hình nặn của anh. Từ món đồ chơi dân gian quen thuộc, tò he trở thành một chi tiết dẫn dắt cảm xúc, gắn chặt với nhân vật và mạch kể của cả tác phẩm.
+          </p>
+
+          <figure class="mv-card mv-card--tr reveal">
+            <img
+              src="Emagazine/images/c9658187165194ef088ad215d7c01de98d125aeb.png"
+              alt="Cận cảnh bàn tay nâng niu con tò he trong MV"
+              class="lightbox-trigger"
+              data-caption="Tò he trở thành chi tiết dẫn dắt cảm xúc xuyên suốt mạch kể của MV"
+            />
+          </figure>
+
+          <figure class="mv-card mv-card--bl reveal">
+            <img
+              src="Emagazine/images/25585e7f76bbb08fc01f10ba5a14ceecb311b133.png"
+              alt="Nhân vật nam ngắm nhìn hình nặn tò he"
+              class="lightbox-trigger"
+              data-caption="Tạo hình cổ trang kết hợp chất liệu tò he truyền thống"
+            />
+          </figure>
+
+          <figure class="mv-card mv-card--br reveal">
+            <img
+              src="Emagazine/images/a38a99a4f60ef7775fdd7a350f33462c5446962b.png"
+              alt="Khung cảnh gian hàng tò he trong MV Có Công Mài Sắc"
+              class="lightbox-trigger"
+              data-caption="Gánh hàng tò he lung linh trong không gian nghệ thuật của MV"
+            />
+          </figure>
+
+          <p class="mv-collage__text mv-collage__text--bl reveal">
+            Lựa chọn hình ảnh tò he không chỉ tạo dấu ấn thị giác độc đáo cho MV, mà còn gửi gắm mong muốn của nữ ca sĩ trong việc đưa văn hóa Việt đến gần hơn với khán giả trẻ qua âm nhạc và hình ảnh.
+          </p>
+        </div>
+
+        <!-- Framed Quote Box (Ngô Lan Hương) -->
+        <div class="artist-quote reveal">
+          <div class="artist-quote__box">
+            <img
+              src="Emagazine/images/b49f8aa2f9e003a88a50877ab83a017c88a5a080.png"
+              alt=""
+              class="artist-quote__frame"
+              aria-hidden="true"
+            />
+            <div class="artist-quote__inner">
+              <figure class="artist-quote__avatar">
+                <img
+                  src="Emagazine/images/65ecbef6a7dbd5d7f90c37cf523c29be5dbc104a.png"
+                  alt="Ca sĩ Ngô Lan Hương"
+                  class="lightbox-trigger"
+                  data-caption="Ca sĩ Ngô Lan Hương — chủ nhân MV Có Công Mài “Sắc”"
+                />
+              </figure>
+              <blockquote class="artist-quote__copy">
+                <span class="artist-quote__mark" aria-hidden="true">“</span>
+                <p>Hương hy vọng có thể đóng góp một phần nhỏ vào việc giữ gìn và bảo tồn những giá trị văn hóa của đất Việt thông qua âm nhạc và hình ảnh</p>
+                <span class="artist-quote__mark" aria-hidden="true">”</span>
+              </blockquote>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== CHƯƠNG 05 ==================== -->
+      <section class="chapter chapter--dark chapter--ch5" id="chuong-5">
+        <header class="chapter-header chapter-header--dark reveal">
+          <div class="chapter-header__mascot chapter-header__mascot--left mascot-ch5-l" aria-hidden="true">
+            <img src="Emagazine/images/d18766904290b7281fca223c006ce8c649181eb4.png" alt="" />
+          </div>
+
+          <div class="chapter-header__center">
+            <div class="chapter-header__top">
+              <span class="chapter-header__meta">eMagazine</span>
+              <div class="chapter-header__badge">
+                <img src="Emagazine/images/41306f654d48321984edec9e626c0dd8319a7dbc.png" alt="" aria-hidden="true" />
+                <span class="chapter-header__num">05</span>
+              </div>
+              <span class="chapter-header__meta">12.2026</span>
+            </div>
+            <h2 class="chapter-header__title">
+              <span class="chapter-header__line1">ĐỂ VĂN HÓA</span>
+              <span class="chapter-header__line2">SỐNG CÙNG THỜI ĐẠI</span>
+            </h2>
+            <div class="chapter-header__flourish" aria-hidden="true">
+              <img src="Emagazine/images/c8930281a21853fa7e1af4ab06060e4d90dd3fda.png" alt="" />
+            </div>
+          </div>
+
+          <div class="chapter-header__mascot chapter-header__mascot--right mascot-ch5-r" aria-hidden="true">
+            <img src="Emagazine/images/d18766904290b7281fca223c006ce8c649181eb4.png" alt="" />
+          </div>
+        </header>
+
+        <div class="editorial-col">
+          <p class="body-text body-text--light reveal">
+            Đi qua bao biến chuyển của đời sống, hình hài tò he có thể đổi thay và không gian gặp gỡ công chúng ngày càng rộng mở, nhưng hơi ấm từ đôi bàn tay người thợ và niềm vui giản dị khi đón lấy một hình nặn nhỏ bé vẫn vẹn nguyên. Bằng cách bước ra khỏi khung kính hoài niệm để trò chuyện cùng thế hệ mới, những sắc bột làng Xuân La vẫn đang lặng lẽ viết tiếp câu chuyện của mình - bền bỉ, tươi mới và gần gũi.
+          </p>
+        </div>
+
+        <!-- Closing Quote with Symmetrical Decorative Clouds -->
+        <div class="closing-quote-band">
+          <div class="cloud cloud--footer-l" data-cloud-speed="0.04" data-cloud-dir="-1" aria-hidden="true">
+            <div class="cloud__flip">
+              <img src="Emagazine/images/c4224f4eeb0a278d9e8023ce7da91bfa2fe05cd7.png" alt="" />
+            </div>
+          </div>
+
+          <blockquote class="pull-quote pull-quote--dark reveal">
+            <span class="pull-quote__mark" aria-hidden="true">“</span>
+            <p class="pull-quote__text">Văn hóa truyền thống không nhất thiết phải đứng yên để được gọi là truyền thống</p>
+            <span class="pull-quote__mark" aria-hidden="true">”</span>
+          </blockquote>
+
+          <div class="cloud cloud--footer-r" data-cloud-speed="0.04" data-cloud-dir="1" aria-hidden="true">
+            <img src="Emagazine/images/c4224f4eeb0a278d9e8023ce7da91bfa2fe05cd7.png" alt="" />
+          </div>
+        </div>
+
+        <!-- Footer Sign-off -->
+        <footer class="emag-footer reveal">
+          <div class="emag-footer__inner">
+            <span>EMAGAZINE</span>
+            <span>12.2026</span>
+          </div>
+        </footer>
+      </section>
+    </div>
+  </main>
+
+  <!-- Image Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Xem ảnh phóng to">
+    <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Đóng ảnh phóng to">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+        <path d="M18 6L6 18M6 6l12 12" />
+      </svg>
+    </button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" type="button" aria-label="Ảnh trước">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M15 18l-6-6 6-6" />
+      </svg>
+    </button>
+    <figure class="lightbox__stage">
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <figcaption class="lightbox__caption" id="lightboxCaption"></figcaption>
+      <div class="lightbox__counter" id="lightboxCounter"></div>
+    </figure>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" type="button" aria-label="Ảnh tiếp theo">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 18l6-6-6-6" />
+      </svg>
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
