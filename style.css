@@ -1035,7 +1035,7 @@ figure {
 .curved-showcase {
   position: relative;
   width: 100%;
-  padding-bottom: calc(189 * var(--u));
+  padding-bottom: 0;
 }
 
 .curved-showcase__banner {
@@ -1079,7 +1079,7 @@ figure {
 }
 
 .showcase-circle--left img { object-position: 32% center; }
-.showcase-circle--center { transform: translateY(calc(189 * var(--u))); }
+.showcase-circle--center { margin-top: calc(189 * var(--u)); }
 .showcase-circle--right img { object-position: 50% 48%; }
 
 /* 5-Step Zigzag Stage (EXACT Figma 1388 x 1852 symmetrical layout + Scroll-drawn SVG Arrows) */
@@ -1770,7 +1770,7 @@ figure {
     gap: 10px;
   }
   .showcase-circle { width: 100%; height: auto; aspect-ratio: 1 / 1; border-width: 6px; }
-  .showcase-circle--center { transform: translateY(20px); }
+  .showcase-circle--center { margin-top: 24px; }
 
   /* 5-Step Process Mobile (stacked with scroll-drawn curved red dashed SVG arrows) */
   .steps-stage {
